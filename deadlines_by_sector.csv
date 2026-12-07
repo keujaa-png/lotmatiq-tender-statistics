@@ -1,0 +1,115 @@
+country,sector,median_days,pct_under_15_days,notices,source,page
+FR,Assurances,27,16,156,"BOAMP (DILA), Licence Ouverte 2.0 ; DECP (data.gouv.fr), Licence Ouverte 2.0",https://www.lotmatiq.com/statistiques-marches-publics
+FR,Plâtrerie et isolation,28.5,7,122,"BOAMP (DILA), Licence Ouverte 2.0 ; DECP (data.gouv.fr), Licence Ouverte 2.0",https://www.lotmatiq.com/statistiques-marches-publics
+FR,Fourniture d'énergie et carburants,30,8,97,"BOAMP (DILA), Licence Ouverte 2.0 ; DECP (data.gouv.fr), Licence Ouverte 2.0",https://www.lotmatiq.com/statistiques-marches-publics
+FR,Peinture et revêtements,30,7,221,"BOAMP (DILA), Licence Ouverte 2.0 ; DECP (data.gouv.fr), Licence Ouverte 2.0",https://www.lotmatiq.com/statistiques-marches-publics
+FR,Restauration collective,30,5,193,"BOAMP (DILA), Licence Ouverte 2.0 ; DECP (data.gouv.fr), Licence Ouverte 2.0",https://www.lotmatiq.com/statistiques-marches-publics
+FR,Électricité et éclairage public,30,7,429,"BOAMP (DILA), Licence Ouverte 2.0 ; DECP (data.gouv.fr), Licence Ouverte 2.0",https://www.lotmatiq.com/statistiques-marches-publics
+FR,Aires de jeux et équipements sportifs,31,3,67,"BOAMP (DILA), Licence Ouverte 2.0 ; DECP (data.gouv.fr), Licence Ouverte 2.0",https://www.lotmatiq.com/statistiques-marches-publics
+FR,Assistance à maîtrise d'ouvrage,31,9,174,"BOAMP (DILA), Licence Ouverte 2.0 ; DECP (data.gouv.fr), Licence Ouverte 2.0",https://www.lotmatiq.com/statistiques-marches-publics
+FR,Bâtiment et second œuvre,31,6,659,"BOAMP (DILA), Licence Ouverte 2.0 ; DECP (data.gouv.fr), Licence Ouverte 2.0",https://www.lotmatiq.com/statistiques-marches-publics
+FR,"Chauffage, ventilation, plomberie",31,6,368,"BOAMP (DILA), Licence Ouverte 2.0 ; DECP (data.gouv.fr), Licence Ouverte 2.0",https://www.lotmatiq.com/statistiques-marches-publics
+FR,Collecte et traitement des déchets,31,10,160,"BOAMP (DILA), Licence Ouverte 2.0 ; DECP (data.gouv.fr), Licence Ouverte 2.0",https://www.lotmatiq.com/statistiques-marches-publics
+FR,Contrôle technique et diagnostics,31,6,81,"BOAMP (DILA), Licence Ouverte 2.0 ; DECP (data.gouv.fr), Licence Ouverte 2.0",https://www.lotmatiq.com/statistiques-marches-publics
+FR,Couverture et étanchéité,31,8,108,"BOAMP (DILA), Licence Ouverte 2.0 ; DECP (data.gouv.fr), Licence Ouverte 2.0",https://www.lotmatiq.com/statistiques-marches-publics
+FR,Denrées alimentaires,31,5,87,"BOAMP (DILA), Licence Ouverte 2.0 ; DECP (data.gouv.fr), Licence Ouverte 2.0",https://www.lotmatiq.com/statistiques-marches-publics
+FR,Démolition et désamiantage,31,5,149,"BOAMP (DILA), Licence Ouverte 2.0 ; DECP (data.gouv.fr), Licence Ouverte 2.0",https://www.lotmatiq.com/statistiques-marches-publics
+FR,Espaces verts,31,5,211,"BOAMP (DILA), Licence Ouverte 2.0 ; DECP (data.gouv.fr), Licence Ouverte 2.0",https://www.lotmatiq.com/statistiques-marches-publics
+FR,Maîtrise d'œuvre et architecture,31,7,270,"BOAMP (DILA), Licence Ouverte 2.0 ; DECP (data.gouv.fr), Licence Ouverte 2.0",https://www.lotmatiq.com/statistiques-marches-publics
+FR,Menuiserie,31,4,225,"BOAMP (DILA), Licence Ouverte 2.0 ; DECP (data.gouv.fr), Licence Ouverte 2.0",https://www.lotmatiq.com/statistiques-marches-publics
+FR,Nettoyage et propreté,31,8,220,"BOAMP (DILA), Licence Ouverte 2.0 ; DECP (data.gouv.fr), Licence Ouverte 2.0",https://www.lotmatiq.com/statistiques-marches-publics
+FR,Signalisation et mobilier urbain,31,5,97,"BOAMP (DILA), Licence Ouverte 2.0 ; DECP (data.gouv.fr), Licence Ouverte 2.0",https://www.lotmatiq.com/statistiques-marches-publics
+FR,Sécurité et gardiennage,31,8,177,"BOAMP (DILA), Licence Ouverte 2.0 ; DECP (data.gouv.fr), Licence Ouverte 2.0",https://www.lotmatiq.com/statistiques-marches-publics
+FR,Véhicules et engins,31,3,192,"BOAMP (DILA), Licence Ouverte 2.0 ; DECP (data.gouv.fr), Licence Ouverte 2.0",https://www.lotmatiq.com/statistiques-marches-publics
+FR,Études et conseil,31,8,293,"BOAMP (DILA), Licence Ouverte 2.0 ; DECP (data.gouv.fr), Licence Ouverte 2.0",https://www.lotmatiq.com/statistiques-marches-publics
+FR,Maçonnerie et gros œuvre,31.5,5,240,"BOAMP (DILA), Licence Ouverte 2.0 ; DECP (data.gouv.fr), Licence Ouverte 2.0",https://www.lotmatiq.com/statistiques-marches-publics
+FR,Blanchisserie et vêtements de travail,32,7,87,"BOAMP (DILA), Licence Ouverte 2.0 ; DECP (data.gouv.fr), Licence Ouverte 2.0",https://www.lotmatiq.com/statistiques-marches-publics
+FR,Communication et impression,32,9,217,"BOAMP (DILA), Licence Ouverte 2.0 ; DECP (data.gouv.fr), Licence Ouverte 2.0",https://www.lotmatiq.com/statistiques-marches-publics
+FR,Formation,32,7,107,"BOAMP (DILA), Licence Ouverte 2.0 ; DECP (data.gouv.fr), Licence Ouverte 2.0",https://www.lotmatiq.com/statistiques-marches-publics
+FR,Informatique et logiciels,32,6,140,"BOAMP (DILA), Licence Ouverte 2.0 ; DECP (data.gouv.fr), Licence Ouverte 2.0",https://www.lotmatiq.com/statistiques-marches-publics
+FR,Matériel médical,32,8,49,"BOAMP (DILA), Licence Ouverte 2.0 ; DECP (data.gouv.fr), Licence Ouverte 2.0",https://www.lotmatiq.com/statistiques-marches-publics
+FR,Mobilier et fournitures,32,6,112,"BOAMP (DILA), Licence Ouverte 2.0 ; DECP (data.gouv.fr), Licence Ouverte 2.0",https://www.lotmatiq.com/statistiques-marches-publics
+FR,Travaux publics et voirie,32,6,574,"BOAMP (DILA), Licence Ouverte 2.0 ; DECP (data.gouv.fr), Licence Ouverte 2.0",https://www.lotmatiq.com/statistiques-marches-publics
+FR,Vidéoprotection et contrôle d'accès,32,12,60,"BOAMP (DILA), Licence Ouverte 2.0 ; DECP (data.gouv.fr), Licence Ouverte 2.0",https://www.lotmatiq.com/statistiques-marches-publics
+FR,Événementiel,32,4,48,"BOAMP (DILA), Licence Ouverte 2.0 ; DECP (data.gouv.fr), Licence Ouverte 2.0",https://www.lotmatiq.com/statistiques-marches-publics
+FR,Ascenseurs,33,4,81,"BOAMP (DILA), Licence Ouverte 2.0 ; DECP (data.gouv.fr), Licence Ouverte 2.0",https://www.lotmatiq.com/statistiques-marches-publics
+FR,Télécommunications et téléphonie,33,9,32,"BOAMP (DILA), Licence Ouverte 2.0 ; DECP (data.gouv.fr), Licence Ouverte 2.0",https://www.lotmatiq.com/statistiques-marches-publics
+FR,Eau et assainissement,34,6,326,"BOAMP (DILA), Licence Ouverte 2.0 ; DECP (data.gouv.fr), Licence Ouverte 2.0",https://www.lotmatiq.com/statistiques-marches-publics
+FR,Photovoltaïque et énergies renouvelables,35,2,42,"BOAMP (DILA), Licence Ouverte 2.0 ; DECP (data.gouv.fr), Licence Ouverte 2.0",https://www.lotmatiq.com/statistiques-marches-publics
+FR,Serrurerie et métallerie,35,1,67,"BOAMP (DILA), Licence Ouverte 2.0 ; DECP (data.gouv.fr), Licence Ouverte 2.0",https://www.lotmatiq.com/statistiques-marches-publics
+UK,Research and development,26,16,55,"Find a Tender (Cabinet Office), Open Government Licence v3.0",https://www.lotmatiq.com/uk/tender-statistics
+UK,Events and culture,28,7,57,"Find a Tender (Cabinet Office), Open Government Licence v3.0",https://www.lotmatiq.com/uk/tender-statistics
+UK,Training and education,28,5,96,"Find a Tender (Cabinet Office), Open Government Licence v3.0",https://www.lotmatiq.com/uk/tender-statistics
+UK,Energy and utilities,28.5,18,38,"Find a Tender (Cabinet Office), Open Government Licence v3.0",https://www.lotmatiq.com/uk/tender-statistics
+UK,Furniture and fit-out,29,10,41,"Find a Tender (Cabinet Office), Open Government Licence v3.0",https://www.lotmatiq.com/uk/tender-statistics
+UK,Architecture and engineering services,30,4,137,"Find a Tender (Cabinet Office), Open Government Licence v3.0",https://www.lotmatiq.com/uk/tender-statistics
+UK,Consultancy and professional services,30,8,98,"Find a Tender (Cabinet Office), Open Government Licence v3.0",https://www.lotmatiq.com/uk/tender-statistics
+UK,Catering and food,31,2,43,"Find a Tender (Cabinet Office), Open Government Licence v3.0",https://www.lotmatiq.com/uk/tender-statistics
+UK,Cleaning,31,5,41,"Find a Tender (Cabinet Office), Open Government Licence v3.0",https://www.lotmatiq.com/uk/tender-statistics
+UK,Electrical installation,31,2,55,"Find a Tender (Cabinet Office), Open Government Licence v3.0",https://www.lotmatiq.com/uk/tender-statistics
+UK,Medical equipment and supplies,31,4,57,"Find a Tender (Cabinet Office), Open Government Licence v3.0",https://www.lotmatiq.com/uk/tender-statistics
+UK,"Windows, doors and joinery",31,4,48,"Find a Tender (Cabinet Office), Open Government Licence v3.0",https://www.lotmatiq.com/uk/tender-statistics
+UK,"Marketing, communications and print",31.5,7,74,"Find a Tender (Cabinet Office), Open Government Licence v3.0",https://www.lotmatiq.com/uk/tender-statistics
+UK,Construction and building works,32,4,137,"Find a Tender (Cabinet Office), Open Government Licence v3.0",https://www.lotmatiq.com/uk/tender-statistics
+UK,Grounds maintenance and landscaping,32,4,47,"Find a Tender (Cabinet Office), Open Government Licence v3.0",https://www.lotmatiq.com/uk/tender-statistics
+UK,Health and social care services,32,4,209,"Find a Tender (Cabinet Office), Open Government Licence v3.0",https://www.lotmatiq.com/uk/tender-statistics
+UK,"IT, software and digital",32,4,146,"Find a Tender (Cabinet Office), Open Government Licence v3.0",https://www.lotmatiq.com/uk/tender-statistics
+UK,Laboratory and scientific equipment,32,4,48,"Find a Tender (Cabinet Office), Open Government Licence v3.0",https://www.lotmatiq.com/uk/tender-statistics
+UK,Vehicles and fleet,32,2,41,"Find a Tender (Cabinet Office), Open Government Licence v3.0",https://www.lotmatiq.com/uk/tender-statistics
+UK,Waste management and recycling,32,6,66,"Find a Tender (Cabinet Office), Open Government Licence v3.0",https://www.lotmatiq.com/uk/tender-statistics
+UK,Facilities management and maintenance,32.5,3,90,"Find a Tender (Cabinet Office), Open Government Licence v3.0",https://www.lotmatiq.com/uk/tender-statistics
+UK,Civil engineering and highways,35,5,93,"Find a Tender (Cabinet Office), Open Government Licence v3.0",https://www.lotmatiq.com/uk/tender-statistics
+UK,"Heating, ventilation and plumbing",35,4,47,"Find a Tender (Cabinet Office), Open Government Licence v3.0",https://www.lotmatiq.com/uk/tender-statistics
+UK,Transport and logistics,35,9,34,"Find a Tender (Cabinet Office), Open Government Licence v3.0",https://www.lotmatiq.com/uk/tender-statistics
+DE,Beförderung und Transport,16.5,48,146,oeffentlichevergabe.de (Datenservice Öffentlicher Einkauf),https://www.lotmatiq.com/de/vergabestatistik
+DE,Büromaterial und Papier,21.5,12,42,oeffentlichevergabe.de (Datenservice Öffentlicher Einkauf),https://www.lotmatiq.com/de/vergabestatistik
+DE,"Werbung, Druck und Kommunikation",30,16,113,oeffentlichevergabe.de (Datenservice Öffentlicher Einkauf),https://www.lotmatiq.com/de/vergabestatistik
+DE,Forschung und Entwicklung,31,17,30,oeffentlichevergabe.de (Datenservice Öffentlicher Einkauf),https://www.lotmatiq.com/de/vergabestatistik
+DE,"IT, Software und Hardware",31,14,638,oeffentlichevergabe.de (Datenservice Öffentlicher Einkauf),https://www.lotmatiq.com/de/vergabestatistik
+DE,Labor- und Messtechnik,31,17,183,oeffentlichevergabe.de (Datenservice Öffentlicher Einkauf),https://www.lotmatiq.com/de/vergabestatistik
+DE,Sicherheits- und Wachdienste,31,6,98,oeffentlichevergabe.de (Datenservice Öffentlicher Einkauf),https://www.lotmatiq.com/de/vergabestatistik
+DE,Soziale Dienstleistungen,31,9,117,oeffentlichevergabe.de (Datenservice Öffentlicher Einkauf),https://www.lotmatiq.com/de/vergabestatistik
+DE,"Strom, Gas und Energie",31,8,133,oeffentlichevergabe.de (Datenservice Öffentlicher Einkauf),https://www.lotmatiq.com/de/vergabestatistik
+DE,Veranstaltungen und Kultur,31,11,94,oeffentlichevergabe.de (Datenservice Öffentlicher Einkauf),https://www.lotmatiq.com/de/vergabestatistik
+DE,Wartung und Instandhaltung,31,7,397,oeffentlichevergabe.de (Datenservice Öffentlicher Einkauf),https://www.lotmatiq.com/de/vergabestatistik
+DE,Abfall und Entsorgung,32,8,240,oeffentlichevergabe.de (Datenservice Öffentlicher Einkauf),https://www.lotmatiq.com/de/vergabestatistik
+DE,Architektur- und Ingenieurleistungen,32,5,1309,oeffentlichevergabe.de (Datenservice Öffentlicher Einkauf),https://www.lotmatiq.com/de/vergabestatistik
+DE,Beratung und Gutachten,32,7,213,oeffentlichevergabe.de (Datenservice Öffentlicher Einkauf),https://www.lotmatiq.com/de/vergabestatistik
+DE,Elektrotechnik,32,4,624,oeffentlichevergabe.de (Datenservice Öffentlicher Einkauf),https://www.lotmatiq.com/de/vergabestatistik
+DE,Garten- und Landschaftsbau,32,8,203,oeffentlichevergabe.de (Datenservice Öffentlicher Einkauf),https://www.lotmatiq.com/de/vergabestatistik
+DE,Medizintechnik und Medizinbedarf,32,5,114,oeffentlichevergabe.de (Datenservice Öffentlicher Einkauf),https://www.lotmatiq.com/de/vergabestatistik
+DE,Möbel und Einrichtung,32,7,187,oeffentlichevergabe.de (Datenservice Öffentlicher Einkauf),https://www.lotmatiq.com/de/vergabestatistik
+DE,Tiefbau und Straßenbau,32,6,1225,oeffentlichevergabe.de (Datenservice Öffentlicher Einkauf),https://www.lotmatiq.com/de/vergabestatistik
+DE,Bildung und Schulungen,33,5,194,oeffentlichevergabe.de (Datenservice Öffentlicher Einkauf),https://www.lotmatiq.com/de/vergabestatistik
+DE,Dach- und Zimmererarbeiten,33,3,326,oeffentlichevergabe.de (Datenservice Öffentlicher Einkauf),https://www.lotmatiq.com/de/vergabestatistik
+DE,Fahrzeuge,33,6,354,oeffentlichevergabe.de (Datenservice Öffentlicher Einkauf),https://www.lotmatiq.com/de/vergabestatistik
+DE,"Fenster, Türen und Tischlerarbeiten",33,6,574,oeffentlichevergabe.de (Datenservice Öffentlicher Einkauf),https://www.lotmatiq.com/de/vergabestatistik
+DE,"Heizung, Sanitär und Lüftung",33,5,491,oeffentlichevergabe.de (Datenservice Öffentlicher Einkauf),https://www.lotmatiq.com/de/vergabestatistik
+DE,Hochbau,33,5,2000,oeffentlichevergabe.de (Datenservice Öffentlicher Einkauf),https://www.lotmatiq.com/de/vergabestatistik
+DE,Maler- und Lackierarbeiten,33,6,357,oeffentlichevergabe.de (Datenservice Öffentlicher Einkauf),https://www.lotmatiq.com/de/vergabestatistik
+DE,Dienst- und Schutzkleidung,34,5,55,oeffentlichevergabe.de (Datenservice Öffentlicher Einkauf),https://www.lotmatiq.com/de/vergabestatistik
+DE,Gebäudereinigung,34,6,230,oeffentlichevergabe.de (Datenservice Öffentlicher Einkauf),https://www.lotmatiq.com/de/vergabestatistik
+DE,Catering und Verpflegung,35,4,50,oeffentlichevergabe.de (Datenservice Öffentlicher Einkauf),https://www.lotmatiq.com/de/vergabestatistik
+DE,Winterdienst und Straßenreinigung,35.5,7,46,oeffentlichevergabe.de (Datenservice Öffentlicher Einkauf),https://www.lotmatiq.com/de/vergabestatistik
+ES,Eventos y cultura,15,22,547,Plataforma de Contratación del Sector Público,https://www.lotmatiq.com/es/estadisticas-licitaciones
+ES,Alimentación y catering,16,27,236,Plataforma de Contratación del Sector Público,https://www.lotmatiq.com/es/estadisticas-licitaciones
+ES,Comunicación y publicidad,16,16,370,Plataforma de Contratación del Sector Público,https://www.lotmatiq.com/es/estadisticas-licitaciones
+ES,Formación,16,20,331,Plataforma de Contratación del Sector Público,https://www.lotmatiq.com/es/estadisticas-licitaciones
+ES,Informática y software,16,21,1035,Plataforma de Contratación del Sector Público,https://www.lotmatiq.com/es/estadisticas-licitaciones
+ES,Limpieza,16,12,367,Plataforma de Contratación del Sector Público,https://www.lotmatiq.com/es/estadisticas-licitaciones
+ES,Mobiliario y equipamiento,16,24,509,Plataforma de Contratación del Sector Público,https://www.lotmatiq.com/es/estadisticas-licitaciones
+ES,Vehículos,16,20,735,Plataforma de Contratación del Sector Público,https://www.lotmatiq.com/es/estadisticas-licitaciones
+ES,Servicios sociales,16.5,13,468,Plataforma de Contratación del Sector Público,https://www.lotmatiq.com/es/estadisticas-licitaciones
+ES,Consultoría y asistencia técnica,17,10,572,Plataforma de Contratación del Sector Público,https://www.lotmatiq.com/es/estadisticas-licitaciones
+ES,Mantenimiento de edificios e instalaciones,17,19,1019,Plataforma de Contratación del Sector Público,https://www.lotmatiq.com/es/estadisticas-licitaciones
+ES,Material sanitario,17,19,370,Plataforma de Contratación del Sector Público,https://www.lotmatiq.com/es/estadisticas-licitaciones
+ES,Residuos y medio ambiente,17,19,258,Plataforma de Contratación del Sector Público,https://www.lotmatiq.com/es/estadisticas-licitaciones
+ES,Seguridad y vigilancia,17,12,205,Plataforma de Contratación del Sector Público,https://www.lotmatiq.com/es/estadisticas-licitaciones
+ES,Transporte,17,21,387,Plataforma de Contratación del Sector Público,https://www.lotmatiq.com/es/estadisticas-licitaciones
+ES,Jardinería y zonas verdes,17.5,15,144,Plataforma de Contratación del Sector Público,https://www.lotmatiq.com/es/estadisticas-licitaciones
+ES,Climatización y fontanería,18,20,281,Plataforma de Contratación del Sector Público,https://www.lotmatiq.com/es/estadisticas-licitaciones
+ES,Ingeniería y arquitectura,18,8,881,Plataforma de Contratación del Sector Público,https://www.lotmatiq.com/es/estadisticas-licitaciones
+ES,Electricidad y alumbrado,20,16,404,Plataforma de Contratación del Sector Público,https://www.lotmatiq.com/es/estadisticas-licitaciones
+ES,Obra civil y urbanización,20,9,1487,Plataforma de Contratación del Sector Público,https://www.lotmatiq.com/es/estadisticas-licitaciones
+ES,Obras de edificación,20,9,1311,Plataforma de Contratación del Sector Público,https://www.lotmatiq.com/es/estadisticas-licitaciones
+ES,Pintura,20,11,79,Plataforma de Contratación del Sector Público,https://www.lotmatiq.com/es/estadisticas-licitaciones
